@@ -1,0 +1,1 @@
+These are the values I came up with for the items:
