@@ -1,3 +1,3 @@
 # Quakemaps Homepage
 
-Information about the one deathmatch map for Quake using Trenchbroom.
+This wiki will serve as a process journal documenting my design thinking and process as I develop my first multiplayer map.
